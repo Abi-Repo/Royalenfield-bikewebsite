@@ -1,0 +1,28 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    margin: 30px 90px;
+}
+.nav-logo{
+    font-weight: 600;
+    font-size: 35px;
+    font-family: Oswald;
+}
+.nav-menu{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+.nav-login {
+    background: black;
+    padding: 6px;
+    border-radius: 8px 5px;
+    border: 2px solid black;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.nav-login:hover{
+    background: transparent;
+}
